@@ -1,0 +1,9 @@
+Monday: On Monday I worked on my Portfolio for that week, as well as worked on python more. I continued to edit my tic tac toe game and hangman by making the program more user friendly. I ran into issues trying to make my Rock Paper Scissors more convenient because right now it is a chore to deal with. Instead of typing 1, 2, 3 or even rock, paper scissors, the program makes the player type “Rock” “Paper” or “Scissors”. It makes the game take a lot more effort and time than rock paper scissors usually should take.
+
+Tuesday: On Tuesday me and Michelle were given a special assignment to find out everyone’s periods that they were in the engineering academy and grouping everyone in top pairs for project groups. We ran into a few problems along the way, including one person not having periods that matched up with anyone else, and some people who wanted a say in who their partner was. Eventually we got everyone put in groups that they are satisfied with and who’s periods matched up.
+
+Wednesday: On Wednesday we got into our partnerships to begin working on the perpetual motion machines. My partner is Miles Kretschmer, but he is working on a separate personal project right now, so I combined with Albert and Michelle on their project. We got the ramp working so it moved the metal ball up to the stairs but we reached some issues once we got to the stairs moving up and down.
+
+Thursday: I have no classes on Thursday
+
+Friday: On Friday Albert, Michelle, and I continued to work on our perpetual motion machine. We figured out how to get the gate to open and close, and eventually we got all three processes working separately. The only problem was when we hit the start button the stairs would either move really slow or not at all and sometimes the ramp wouldn’t go all the way up. We have to figure out how we can get the start button to work the same way that the individual process buttons work.
