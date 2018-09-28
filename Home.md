@@ -1,3 +1,3 @@
-[[images/TheRock.JPG]]
+[[images/TheRock.jpg]]
 
 Jacob Dorny's Engineering Wiki Home Page
