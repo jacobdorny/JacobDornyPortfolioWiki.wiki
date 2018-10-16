@@ -1,0 +1,3 @@
+Monday: On Monday I continued my work with the Air Guitar project. I used a program called MidiEditor to take notes that would be out of the range of the guitar and bringing them down into range. I also take out unnecessary notes that would make the piece too complicated for the guitar.
+
+Tuesday: On Tuesday I started using a new website for midi files. This website had better quality midi files, but they were in scores. This meant that when I edited a file I would have about 10 different tracks I had to clean up to find which one was meant to be the guitar parts. Some files have the name of the instrument on each track, but most I have to find for myself.
